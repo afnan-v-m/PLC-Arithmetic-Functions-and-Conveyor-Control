@@ -28,6 +28,10 @@ applications using Ladder Logic.
 
 ### Experiment 1: Arithmetic Functions
 
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Arithmetic-Functions-and-Conveyor-Control/blob/main/Screenshot%202026-12-27%20192103.png)
+
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Arithmetic-Functions-and-Conveyor-Control/blob/main/Screenshot%202026-12-27%20192119.png)
+
 Implemented arithmetic functions using counter values
 and numerical inputs to perform mathematical operations
 in PLC Ladder Logic.
@@ -52,6 +56,11 @@ Key concepts:
 - Monitoring numerical values through the PLC debugger.
 
 ### Experiment 2: Conveyor Belt Box Counting System
+
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Arithmetic-Functions-and-Conveyor-Control/blob/main/Screenshot%202026-12-27%20192203.png)
+
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Arithmetic-Functions-and-Conveyor-Control/blob/main/Screenshot%202026-12-27%20192248.png)
+
 
 Developed a PLC-based conveyor control system using a
 proximity sensor, counter, comparison function, motor,
